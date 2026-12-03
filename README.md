@@ -1,7 +1,12 @@
 # KotovaDemo – Siivousvuorojen hallinta
 
-Demolinkki
-https://kotovademosergeydolzhenko.onrender.com/
+Demolinkki : https://kotovademosergeydolzhenko.onrender.com/
+
+Demon kokeileminen
+
+Aloita demon kokeilu painamalla Palauta demo -painiketta. Toiminto palauttaa alkuperäiset demotiedot ja luo esimerkkivuorot kuluvalle päivälle.
+
+Julkaistu demo käyttää yhteistä demotietokantaa, joten tietojen palauttaminen vaikuttaa kaikkiin demon käyttäjiin.
 
 ## Ratkaistava ongelma
 
