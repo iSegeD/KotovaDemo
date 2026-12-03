@@ -1,5 +1,8 @@
 # KotovaDemo – Siivousvuorojen hallinta
 
+Demolinkki
+https://kotovademosergeydolzhenko.onrender.com/
+
 ## Ratkaistava ongelma
 
 Demo helpottaa siivousyrityksen päivittäistä työnjohtoa työntekijöiden poissaolotilanteissa. Poissaolon merkitseminen vapauttaa työntekijän poissaoloajalle osuvat siivousvuorot, joihin voidaan etsiä sijainen.
